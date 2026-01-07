@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>EduQuiz - Quản trị tác nghiệp HUBT</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1e88e5">
+</head>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+<body>
+
+<header>
+    <h1>EduQuiz</h1>
+    <p>Quản trị tác nghiệp HUBT</p>
+</header>
+
+<div class="container">
+    <div class="progress">
+        <span id="progressText"></span>
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+    </div>
+
+    <div class="quiz-card">
+        <h2 id="question"></h2>
+        <div id="options"></div>
+    </div>
+
+    <div class="controls">
+        <button onclick="prevQuestion()">⬅ Trước</button>
+        <button onclick="nextQuestion()">Sau ➡</button>
+    </div>
+</div>
+
+<script src="questions.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>
